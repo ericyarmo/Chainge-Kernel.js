@@ -1,0 +1,16 @@
+{
+  "name": "chainge-kernel",
+  "version": "1.0.0",
+  "description": "Cryptographic receipts for building verifiable DAGs",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["chainge", "kernel", "cryptography", "dag", "cbor", "ed25519"],
+  "author": "Eric Yarmolinsky",
+  "license": "MIT",
+  "dependencies": {
+    "@noble/ed25519": "^2.1.0"
+  }
+}
